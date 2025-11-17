@@ -1,0 +1,1 @@
+{"version":3,"file":"types.d.ts","sourceRoot":"","sources":["../../../../src/components/base/Spinner/types.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,aAAa,GAAG;IAC3B,SAAS,CAAC,EAAE,MAAM,CAAC;IACnB,KAAK,CAAC,EAAE,MAAM,CAAC;IACf,IAAI,CAAC,EAAE,MAAM,GAAG,MAAM,OAAO,YAAY,CAAC;IAC1C,QAAQ,CAAC,EAAE,OAAO,CAAC;CACnB,CAAA;AAED,oBAAY,YAAY;IACvB,IAAI,KAAK;IACT,OAAO,KAAK;IACZ,KAAK,MAAM;CACX"}
